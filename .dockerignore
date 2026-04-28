@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+tmp/
+*.log
+*.out
+*.err
+*.xlsx
+*.xls
+*.doc
+*.docx
+*.pdf
+server-python.out.log
+server-python.err.log
+server.out.log
+server.err.log

@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: portal-cct-mvp
+    env: docker
+    plan: free
+    autoDeploy: true
+    healthCheckPath: /api/health
+    envVars:
+      - key: PORT
+        value: 10000
+      - key: PORTAL_STATE_DB
+        value: /app/data/portal.db

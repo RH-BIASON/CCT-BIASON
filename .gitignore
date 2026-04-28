@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.db-shm
+*.db-wal
+server.out.log
+server.err.log
+cloudflared-portal.log
+server-python.err.log
+server-python.out.log
+portal-public-url.txt
+mediador-payload.json
