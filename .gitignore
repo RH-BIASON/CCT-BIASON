@@ -5,6 +5,7 @@ __pycache__/
 *.db
 *.db-shm
 *.db-wal
+*.kiro
 server.out.log
 server.err.log
 cloudflared-portal.log
